@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+<meta charset="UTF-8">
+
+<title>Nivel 1</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<div class="contenedor">
+
+<h1>Nivel 1</h1>
+
+<h2>Aula abandonada</h2>
+
+<p>
+Tengo teclas pero no puertas.
+Tengo espacio pero no habitaciones.
+
+¿Qué soy?
+</p>
+
+<input type="text" id="respuesta">
+
+<br><br>
+
+<button onclick="verificar()">
+Resolver
+</button>
+
+<p id="mensaje"></p>
+
+<div id="llave" style="display:none;">
+
+<h2>🔑 Encontraste una llave</h2>
+
+<button onclick="pasarNivel()">
+Ir al Nivel 2
+</button>
+
+</div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
